@@ -18,3 +18,66 @@ Dittrich, Peter. Artificial chemistry (AC) In A. R. Meyers (ed.), Computational 
 
 Hamilton, Walter. Rev. ed., editor, Rieu, E.V. Plato The Symposium. Penguin Books, 2003.
 
+### Project Proposal HFM
+ [Plasma Dynamics in Spirit Stones]
+
+ 
+
+Introduction
+
+The Plasma Dynamics in Spirit Stones is an architectonic media intervention(AMI) project proposal that sways on the scientific fact published on the research by the French physiologist René Quinton in 1904, that the chemical composition of the watery portion of human blood, the plasma, is analogous to that of the sea of our origins, where the process of the natural flow of seawater through hollow structures of rocks played a crucial role for the creation of the conditions necessary for life to originate on earth during the Hadean Eon.(anthropology.mit) This project utilizes the structure of a spirit stone the size of a small boat, as the body, in which synthetic plasma runs throughout. (artnet) The spirit stone structure is advantageous for the integration and distribution of digital and electronic media in the entirety of its body, due to its cracks and openings that also let light and air pass through and when tapped produce bell-like sounds. In this project, the cracks and openings of the spirit stone act as if they were the parts of the human body, where organs are located and serve as paths for the synthetic plasma to travel through and carry nutrients, hormones and proteins as needed. (urmc.rochester)
+
+Behavior
+
+The biological system responsible for the functions and focused movement of the plasma inform the logic that will be simulated in the digital software that runs in the hardware selected for this project, which is an array of LEDs and DIY speakers that will be distributed across the respective openings of the proposed spirit stone structure. The activation of the different LEDs will indicate the path that the synthetic plasma will travel across the various openings of the spirit stone, the amount of brightness will depict the concentration of the respective fluid and the color of the LEDs will show the different components that travel with it. Following the same biological system, the DIY speakers will output bell-like sounds, whose amplitude will correlate with the concentration of the synthetic plasma fluid (higher frequency, higher amplitude) that passes through the body at a given moment and the generation of the sound’s pitch will depend on the kind of the components that come with the fluid and will indicate, either the lack or abundance of the different components on the distributed pools of synthetic plasma across the physical structure (lack-lower sounds, abundance-higher sounds). 
+
+The software responsible for the generation of the light and sonic events that can be used in an embedded computer, which will function as the brain that drives the biological functions of the synthetic plasma inside the spirit stone structure, will be OpenFrameworks and Supercollider for the visual and audio programming of this work respectively. (openframeworks, supercollider)
+
+Form
+
+The physical structure of this AMI project will be realized through several smaller stone molds that will be joined together for the creation of a larger single body of an imaginative spirit stone.  The kinds of stones that will be picked for the making of a spirit stone will follow the aesthetic qualities that a natural one carries. These qualities, according to Chinese philosophy that values the appreciation of rocks, as any other art form, have been described as shou meaning elegant and upright structure; zhou a wrinkled and furrowed texture; lou or cracks that are like channels or paths through the rock; and tou the holes in the rock that allow air and light to pass through.  (theschooloflife)
+
+Conclusion
+
+With this project, I am hoping to prompt others to rethink together with me our building structures and the vast majority of different worlds that inhabit every piece of stone that surrounds us. Instead of the blunt flat walls that make the houses we inhabit today, the Plasma Dynamics in Spirit Stones focuses on the richness of designs and history that we can find on natural rocks, to breathe meaningful life even on the things that we pay less attention to, but carry the origin of life within them.
+
+References:
+
+artnet, (http://www.artnet.com/magazine_pre2000/features/mendelsohn/mendelsohn8-26-96.asp)
+
+openframeworks, (https://openframeworks.cc)
+
+supercollider, (https://supercollider.github.io)
+
+urmc.rochester, (https://www.urmc.rochester.edu/encyclopedia/content.aspx?ContentTypeID=160&ContentID=37)
+
+anthropology.mit, (http://anthropology.mit.edu/sites/default/files/documents/helmreich_blood_waves.pdf)
+
+Bibliography: 
+
+Singer, Jonathan, Kemin Hu, and Thomas S. Elias. Spirit Stones : the Ancient Art of Scholar’s Rock First edition. New York: Abbeville Press, 2014.
+
+Italo, Calvino, Blood Sea in t zero, tr. William Weaver. London, New York, NY and San Diego, CA: Harcourt Inc., 1969, pp. 39–46 (excerpt)
+
+Sketch:Ideation
+
+
+
+ 
+
+Inspiration:
+
+Brandon Clifford, Volumetric Design and Matter Periscope, Marmomacc, 2014
+
+
+
+
+Liu Dan (Chinese, born 1953). Taihu Rock from Jiemei Studio, 2006. Ink on paper, Image: 102 3/8 x 60 1/8 in. (260 x 152.7 cm). Brooklyn Museum, Gift of the Asian Art Council, 2005 China Trip Participants, in honor of Amy G. Poster, Lisa and Bernard Selz Curator and Chair, Asian Art, 2006.19 (Photo: Brooklyn Museum, 2006.19_PS6.jpg) 
+
+ 
+
+
+Kish,Matt, MattIllustration for "Blood, Sea" by Italo Calvino, from "The Complete Cosmicomics" Art Print
+
+
+
