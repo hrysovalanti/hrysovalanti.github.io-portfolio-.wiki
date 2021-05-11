@@ -1,4 +1,4 @@
-* ### [[Research Statement HFM]]
+* ### Research Statement HFM
 * ### [[Project Proposal HFM]]
 * ### [[Experiential Storyboard HFM]]
 * ### [[Annotated Biobliography]]
