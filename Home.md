@@ -1,6 +1,6 @@
-* #  Research Statement HFM
-* ## Project Proposal HFM
-* ### Paper Abstract
+1.  #  Research Statement HFM
+1.  ## Project Proposal HFM
+1.  ### Paper Abstract
 # Research Statement HFM
 The area of research I am interested in is based on an exploration of the digital worldmaking that brings together philosophical research and computational creation with affective computing. During my Master’s studies, I developed the beginnings of a framework that applies the quantitative analysis of human physiological systems (heart, breathing, etc.) to the behaviour of cybernetic kinetic sculptures in an interactive installation, which resulted in my Master’s research project, a work called Thumos. Thumos is a term coined by Plato that means the whole of emotions (Hamilton, 2003, p. 88). Thumos consists of an array of five free-standing sculptures that negotiate with each other through stochastically generated dialogues that are influenced by their internal synthetic emotive states. These emotive states are created in software by an algorithm inspired by Plato’s Thumos using an artificial chemistry system that is influenced by internal and external processes (Dittrich, 2012, p.185).
 
