@@ -78,6 +78,56 @@ Liu Dan (Chinese, born 1953). Taihu Rock from Jiemei Studio, 2006. Ink on paper,
 
 
 Kish,Matt, MattIllustration for "Blood, Sea" by Italo Calvino, from "The Complete Cosmicomics" Art Print
+### Paper Abstract
+Title: Synthetic and Natural Bio-Physiological Perspectives on Affect.
+
+This abstract describes my contribution to the collaborative project we have undertaken with my team for the Vertical Studio Lab II course in the doctoral program of the digital media department of York University. In this project, what my team has been researching about and have been creating content for is how a person’s heart and breathing can control a digitally mediated physical installation in conjunction with an artificial life system that takes back some of that control to open a conversation between the objects that make the installation and the participants that share their physiological information. In my work for this project I have been dealing with the simulated behavior of the artificial life system, how it translates into a virtual led interface created by the projection mapping specialist of the team, and how it connects with the information being provided by an array of four participants that interact with four touch bio-sensing physical interfaces created by the electronics specialist of the team. 
+
+The behavior of the artificial life system is inspired by philosopher Plutarch's philosophy of emotions, in which Plutarch treats emotions as a system of dynamic interactions between the different in nature emotions [Lathiris, 2014, p. 16]. From this point of view, each emotion cannot be pure, but it affects and is affected by other emotions, depending on the intensity that each manifests in a person’s soul and the possible links that can be made between them. Following this perspective, the artificial life algorithm is handling an assemblage of different discrete emotions in their dynamic relationships. It is of particular interest to me to study evolutionary systems and explore through abstractions in computational modeling the dynamic relationships of living organisms. Artificial life is a field that explores within computational models the origins of life, thought, and feeling as can be brought into a perceivable being from outside of the physical world [Dittrich, p. 225].
+
+By extension, in the paper, I will try to investigate the nature of emotions and their interactions with each other from different philosophical and computational perspectives that explore affect as a motivator for the manifestation of emotional behavior of humans. Also, I will explain how the interactions of emotions of the artificial life system will be visible on the sculpture, and present a mapping of colors that shows the autonomous operations of emotions and their dependencies with complex organisms. The visualization of the autonomous operation of emotions will follow Plutchick’s color wheel of emotions, in which each emotion will have its distinct color [6seconds].
+
+Furthermore, when participants spend time with the touch bio-sensing physical interfaces embodied in the sculpture, the heart rate, and heart rate variability made available in their bio-sensing stream of data are translated into valence and arousal, following Russel’s Circumplex Model of Affect [Russell, 1980, p. 1172]. The vector of valence and arousal further guides the recognition of the participants' discrete emotions that can be mapped to colors as in Plutchick’s color wheel of emotions [6seconds]. A fact that assists in linking the emotions in the artificial life system with the emotions in the body of the participants, where both follow the same system of colors and range as well as kinds of emotions. 
+
+In the last section of the paper, I will talk about the connections of the emotions from our two sources, being the participants and the array of simulated emotions. These connections will manifest in a conversational system that manifests in the form of a state machine that handles the sum of events from before and after the connection of the artificial system with the participants as well as what is happening during this connection [Pask, 1969, p. 496]. What I am hoping to achieve with this paper is to create new knowledge on the origination of feelings in participatory machines and audiences that share an equitably adaptive environment. 
+
+References:
+
+ 
+
+Dittrich, Peter. “Artificial chemistry (AC) In A. R. Meyers (ed.), Computational Complexity: Theory, Techniques, and Applications”, pp. 185-203, Springer, 2012.
+
+Lathiris, George. Plutarch On Euthymia: How someone can find and maintain his internal peace. Rev. ed., Iliodromio, Athens, 2014. 
+
+6seconds. https://www.6seconds.org/2017/04/27/plutchiks-model-of-emotions/
+
+Pask, Gordon, The Architectural Relevance of Cybernetics, Architectural Design, September issue No 7/6, John Wiley & Sons Ltd, London, 1969, p. 496.
+
+Russell, James. A Circumplex Model of Affect. Journal of Personality and Social Psychology, 1980, doi:39. 1161-1178. 10.1037/h0077714.
+
+ 
+
+Bibliography:
+
+Braitenberg, Valentino. Vehicles: Experiments in Synthetic Psychology. The Massachusetts Institute of Technology, Sabon, 1984. 
+
+Cross, Nigel. Designerly Ways of Knowing. Erscheinungsort nicht ermittelbar: Springer London Ltd, 2010. 
+
+Damasio, Antonio R. The Strange Order of Things: Life, Feeling, and the Making of Cultures. New York: Vintage Books, 2019.
+
+Delanda, Manuel. A Thousand Years of Nonlinear History. New York: Zone Books, 2019. 
+
+Deleuze, Gilles, Félix Guattari, and Brian Massumi. A Thousand Plateaus: Capitalism and Schizophrenia. Minneapolis, London: University of Minnesota Press, 1993. 
+
+R., Parkinson G H. Spinoza: Ethics. Oxford: Oxford University Press, 2000. 
+
+Hosale, Mark-David, Sana Murrani, Alberto de. Campo, and Mark-David Hosale. “Worldmaking as a Conceptual Framework for Computational Art.” Essay. In Worldmaking as Techné: Participatory Art, Music, and Architecture, 144–63. Toronto: Riverside Architectural Press, 2018. 
+
+Lotka, Alfred.J. “Contribution to the Theory of Periodic Reaction.” The Journal of Physical Chemistry, 14, 1910, 271-274.
+
+Maturana, Humberto R., and Francisco J. Varela. Tree of Knowledge: Biological Roots of Human Understanding. Shambhala Pubns., 1992. 
+
+Shanken, Edward A. “Life as We Know It and/or Life as It Could Be: Epistemology and the Ontology/Ontogeny of Artificial Life.” Leonardo 31, no. 5 (1998): 383. https://doi.org/10.2307/1576602. 
 
 
 
