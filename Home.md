@@ -1,4 +1,4 @@
-1.  #  Research Statement HFM
+1.  
 1.  ## Project Proposal HFM
 1.  ### Paper Abstract
 1.  #  Research Statement HFM
